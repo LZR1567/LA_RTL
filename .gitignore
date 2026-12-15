@@ -1,0 +1,8 @@
+*.vcd
+*.fsdb
+*.wlf
+*.log
+*.jou
+work/
+obj_dir/
+.Xil/
